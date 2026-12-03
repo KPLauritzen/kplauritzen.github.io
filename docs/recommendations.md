@@ -8,8 +8,11 @@ Here are some blogs I like.
 - [Morten Hels](https://morten.hels.dk/)
 - [Markus Wüstenberg](https://www.maragu.dev/)
 - [Zeth Odderskov](https://zeth.dk/)
-- [Willi Carlsen](https://wcarlsen.github.io/)
 - [Fred](https://rubberbottom.substack.com/)
+
+## Not friends anymore, because I did not implement snowfall during December on my blog
+
+- [Willi Carlsen](https://wcarlsen.github.io/)
 
 ## Internet people
 
